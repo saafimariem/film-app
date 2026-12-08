@@ -1,0 +1,56 @@
+.home {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: 30px;
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+
+.home-texte h1 {
+  margin: 0 0 10px;
+}
+
+.home-accroche {
+  margin: 0 0 16px;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.home-texte p {
+  max-width: 46ch;
+}
+
+.home-affiches {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.home-affiche {
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 2 / 3;
+  border: 1px solid #ccc;
+  background: #ddd;
+}
+
+.home-affiche img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+@media (max-width: 700px) {
+  .home {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 24px 16px;
+  }
+
+  .home-affiches {
+    grid-template-columns: repeat(3, minmax(0, 120px));
+  }
+}

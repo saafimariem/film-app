@@ -1,0 +1,39 @@
+.filtres {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 14px;
+  margin-bottom: 8px;
+}
+
+.filtres .champ input,
+.filtres .champ select {
+  width: 100%;
+  padding: 9px;
+  border: 1px solid #999;
+  background: #fff;
+  color: #222;
+  font: inherit;
+}
+
+.filtres .champ input:focus,
+.filtres .champ select:focus {
+  border-color: #1d4e89;
+  outline: 2px solid #b8cce2;
+}
+
+.compteur {
+  margin: 12px 0 18px;
+  color: #666;
+}
+
+.grille-films {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 16px;
+}
+
+@media (max-width: 560px) {
+  .filtres {
+    grid-template-columns: 1fr;
+  }
+}

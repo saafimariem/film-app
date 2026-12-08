@@ -1,0 +1,13 @@
+{
+  "name": "movies-api",
+  "version": "1.0.0",
+  "description": "API REST pour le mini-projet React.js (gestion des films) - GLSI 2",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "reset": "node reset.js"
+  },
+  "dependencies": {
+    "json-server": "0.17.4"
+  }
+}

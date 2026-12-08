@@ -1,0 +1,13 @@
+.favori-btn {
+  min-width: 38px;
+  min-height: 36px;
+  border: 1px solid #aaa;
+  background: #fff;
+  color: #555;
+  cursor: pointer;
+}
+
+.favori-btn:hover,
+.favori-btn.actif {
+  color: #b42318;
+}

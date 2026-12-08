@@ -1,0 +1,23 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 24px;
+  background: #1d4e89;
+  color: #fff;
+}
+
+.header-marque {
+  color: #fff;
+  text-decoration: none;
+}
+
+.header-nom {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.header-slogan {
+  margin: 0;
+}

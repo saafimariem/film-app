@@ -1,0 +1,74 @@
+.film-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  background: #fff;
+}
+
+.champ { display: flex; flex-direction: column; gap: 6px; }
+.champ label { font-weight: 600; }
+
+.champ input,
+.champ select {
+  width: 100%;
+  padding: 9px;
+  border: 1px solid #999;
+  background: #fff;
+  color: #222;
+  font: inherit;
+}
+
+.champ input:focus,
+.champ select:focus {
+  border-color: #1d4e89;
+  outline: 2px solid #b8cce2;
+}
+
+.champ input[aria-invalid="true"],
+.champ select[aria-invalid="true"] {
+  border-color: #b42318;
+}
+
+.rangee-trois {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.erreur {
+  margin: 0;
+  color: #8f1d16;
+  font-size: 0.9rem;
+}
+
+.erreur-api {
+  padding: 10px;
+  background: #fbe9e9;
+}
+
+.apercu-affiche {
+  width: 120px;
+  overflow: hidden;
+  aspect-ratio: 2 / 3;
+}
+
+.apercu-affiche img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+@media (max-width: 640px) {
+  .film-form {
+    padding: 14px;
+  }
+
+  .rangee-trois {
+    grid-template-columns: 1fr;
+  }
+}
